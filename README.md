@@ -51,16 +51,16 @@
 <!-- PROYECTOS DESTACADOS -->
 
 ### [OpenWallet](https://github.com/Angelmrn/OpenWallet.git)
-> **B2B Rewards Platform** | Built with Next.js, Express & PostgreSQL.
+> **E-commerce Integration** | Built with Node.js, Express, TypeScript, PostgreSQL & Next.js.
 - Implemented **JWT authentication** with role-based access control.
 - Designed a 5-table relational schema using **Prisma ORM**.
 - Focused on zero-regression security during the auth lifecycle.
 
-### [Task Flow](https://github.com/Angelmrn/TaskFlow.git)
+### [ShopifySync](https://github.com/Angelmrn/Shopify-Inventory-Sync.git)
 > **Project Management Tool** | Built with Node.js, Express & TypeScript.
-- Automated project lifecycle management (CRUD).
-- Engineered nested project/task hierarchies for complex workflows.
-- Secured API endpoints with **JWT-based authorization**.
+- Built a bidirectional Shopify–PostgreSQL synchronization system using GraphQL and real-time webhooks.
+- Implemented cursor-based pagination, database upserts and webhook idempotency for reliable product synchronization.
+- Secured webhook endpoints with HMAC-SHA256 verification and built a Next.js dashboard for inventory monitoring.
 ---
 
 
